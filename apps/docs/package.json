@@ -36,7 +36,7 @@
     "@lernkit/tracker": "workspace:*",
     "astro": "5.18.1",
     "comlink": "^4.4.2",
-    "pyodide": "^0.29.4",
+    "pyodide": "^314.0.2",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "sharp": "0.34.5"
